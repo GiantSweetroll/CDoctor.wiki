@@ -1,4 +1,4 @@
-# Welcome to the Mod-Conflict-Finder wiki!
+# Welcome to the CDoctor wiki!
 
 ## Links
 [Project Specifications](https://github.com/GiantSweetroll/Mod-Conflict-Finder/wiki/Project-Specifications)

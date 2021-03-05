@@ -11,6 +11,17 @@ An app used to help the user manage and keep track of mods they are using for th
 - Mod conflict link with another registered mod
 - Levels of conflict severity (minor, medium, major)
 - Color indication for conflict severity
+- Mod search filter
+    - Name
+    - Date Registered
+    - Date Last Modified
+    - Author
+- Mod information page data:
+    - Mod Name
+    - Author
+    - Version
+    - Link
+    - Misc notes
 
 ## Screens
 - Login

@@ -21,3 +21,7 @@ An app used to help the user manage and keep track of mods they are using for th
 - Mod page (to register and edit a mod)
 - Overview page (see all of registered mods and their overview of conflicts)
 - Loading Screen
+
+## Initial Version
+[Mod Analyzer](https://github.com/GiantSweetroll/Mod-Analyzer)
+![Mod-Analyzer](https://github.com/GiantSweetroll/CDoctor/blob/main/Documentations/wiki/images/Mod-analyzer.PNG)

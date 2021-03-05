@@ -2,7 +2,7 @@
 
 An app used to help the user manage and keep track of mods they are using for their games.
 
-## Features:
+## Features
 - Manage multiple games
 - Sign up / Sign in to save mods across devices
 - Register a mod
@@ -12,4 +12,4 @@ An app used to help the user manage and keep track of mods they are using for th
 - Levels of conflict severity (minor, medium, major)
 - Color indication for conflict severity
 
-Screens:
+## Screens

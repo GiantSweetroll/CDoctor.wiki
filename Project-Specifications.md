@@ -13,3 +13,11 @@ An app used to help the user manage and keep track of mods they are using for th
 - Color indication for conflict severity
 
 ## Screens
+- Login
+- Sign Up
+- Game Page (list of registered games)
+- Register a game page
+- Edit registered game page
+- Mod page (to register and edit a mod)
+- Overview page (see all of registered mods and their overview of conflicts)
+- Loading Screen
